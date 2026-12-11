@@ -90,6 +90,6 @@ Also try the other [RF example suites](https://github.com/elabit/robotmk-starter
 >
 > **This repository is automatically synced from [elabit/robotmk-starter](https://github.com/elabit/robotmk-starter/tree/main/examples/web-cryptolibrary).**
 > Do not edit files here directly — changes will be overwritten on the next sync.
-> Last sync: [`ebcfaa7`](https://github.com/elabit/robotmk-starter/commit/ebcfaa76ce66ff54fb068c992828c68fc2347ae2)
+> Last sync: [`771e246`](https://github.com/elabit/robotmk-starter/commit/771e246c2c92edf9d319f290d04b1455cfefe20f)
 
 ---
